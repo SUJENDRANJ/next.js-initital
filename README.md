@@ -24,3 +24,6 @@
 #### Routing
 
     1. folder name as route name
+    2. Nested Route
+    3. Dynamic Route
+        - useParams = "use client", props = promise
